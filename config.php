@@ -7,5 +7,3 @@ if(!$conn){
 }
 
 ?>
-http://localhost/inventory_system
-
